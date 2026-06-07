@@ -9,12 +9,21 @@ export default function Navbar() {
   ];
 
   return (
-    <nav style={{ background: "rgba(0,0,0,0.85)", borderBottom: "1px solid rgba(249,115,22,0.3)" }}
-      className="sticky top-0 z-50 backdrop-blur">
+    <nav
+      style={{ background: "rgba(0,0,0,0.85)", borderBottom: "1px solid rgba(249,115,22,0.3)" }}
+      className="sticky top-0 z-50 backdrop-blur"
+    >
       <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
-        <span className="text-2xl font-black text-orange-400 tracking-widest">
-          🐉 Dragon Ball Explorer
-        </span>
+
+        {/* Logo + Título */}
+        <div className="flex items-center gap-2">
+          <span className="text-4xl">🐉</span>
+          <span className="text-2xl font-black text-orange-400 tracking-widest">
+            Dragon Ball Explorer
+          </span>
+        </div>
+
+        {/* Links */}
         <div className="flex gap-6">
           {links.map((link) => (
             <Link
@@ -30,6 +39,7 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
+
       </div>
     </nav>
   );

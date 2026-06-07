@@ -17,7 +17,7 @@ Aplicación web de una sola página (SPA) desarrollada con **React 19 + Vite** q
 - 🏠 **Home**: Hero section con nombre del proyecto, descripción y listado de personajes destacados
 - 📜 **Personajes**: Listado completo con filtro por raza interactivo
 - 🔍 **Detalle**: Página individual de cada personaje con descripción, transformaciones y planeta de origen
-- 🌐 **Consumo de API**: Datos en tiempo real desde [dragonball-api.com](https://dragonball-api.com)
+- 🌐 **Consumo de API**: Datos en tiempo real desde [dragonball-api.com](https://dragonball-api.com/api/characters)
 - 🎨 **UI moderna**: Diseño oscuro con componentes Shadcn/ui y Tailwind CSS
 - ⚡ **Loaders**: Skeletons animados mientras cargan los datos
 - 🔗 **Navegación**: React Router DOM con rutas definidas
@@ -48,8 +48,7 @@ Aplicación web de una sola página (SPA) desarrollada con **React 19 + Vite** q
 
 ```bash
 # 1. Clona el repositorio
-git clone https://github.com/TU_USUARIO/dragonball-react.git
-
+git clone https://github.com/haroldsalvador-ux/Dragon-Ball-Explorer.git
 # 2. Entra a la carpeta del proyecto
 cd dragonball-react
 
@@ -68,15 +67,6 @@ Abre tu navegador en **http://localhost:5173**
 npm run build
 ```
 
----
-
-## 🌐 Rutas de la Aplicación
-
-| Ruta | Descripción |
-|------|-------------|
-| `/` | Home con hero y personajes destacados |
-| `/entities` | Listado completo con filtro por raza |
-| `/character/:id` | Detalle individual del personaje |
 
 ---
 
@@ -93,13 +83,14 @@ npm run build
 
 ## 🚢 Deploy
 
-🔗 **Aplicación en producción:** [TU_LINK_VERCEL_AQUI](#)
+![alt text](docs/deploy.png)
+🔗 **Aplicación en producción:** [https://dragon-ball-explorer.vercel.app/](#)
 
 ---
 
 ## 🎥 Video Demostrativo
 
-📹 **Ver en YouTube:** [TU_LINK_YOUTUBE_AQUI](#)
+📹 **Ver en YouTube:** [https://youtu.be/bIWwQD61SuE](#)
 
 El video muestra:
 - La app en funcionamiento con todas las rutas
